@@ -1,0 +1,4 @@
+streamlit
+youtubetranscriptapi
+python-slugify
+pandas
